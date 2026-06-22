@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F4C3A" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a3527" media="(prefers-color-scheme: dark)" />
+  <meta name="description" data-i18n-attr="description" content="3RBeauty — 抗炎 · 松解 · 恢复。一个关于身体恢复的国际级健康美学品牌。" />
+  <meta name="keywords" content="3RBeauty, 3R, Reduce Inflammation, Release Tension, Restore Energy, 抗炎, 松解, 恢复, 健康, 美学, wellness, beauty" />
+  <meta name="author" content="Richard Chen & Tina Liu" />
+  <meta name="application-name" content="3RBeauty" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="3RBeauty — Reduce · Release · Restore" />
+  <meta property="og:description" content="An international wellness-beauty house built on Reduce Inflammation, Release Tension, and Restore Energy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- iOS Safari / PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="3RBeauty" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="apple-touch-icon" href="assets/img/icon-512.svg" />
+  <link rel="mask-icon" href="assets/img/favicon.svg" color="#0F4C3A" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <title>3RBeauty — Reduce · Release · Restore</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ Top utility bar ============ -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__left">
+        <span data-i18n="utility.tagline">A house of health, beauty, philosophy & brand.</span>
+      </div>
+      <div class="utility-bar__right">
+        <a href="#newsroom" data-i18n="utility.newsroom">Newsroom</a>
+        <a href="#careers" data-i18n="utility.careers">Careers</a>
+        <a href="#investors" data-i18n="utility.investors">Investors</a>
+        <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+          <span class="lang-switch__current" id="langCurrent">中文</span>
+          <span class="lang-switch__sep">/</span>
+          <span class="lang-switch__other" id="langOther">EN</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ Header / Navigation ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="3RBeauty">
+        <svg class="brand__mark" viewBox="0 0 56 56" aria-hidden="true">
+          <circle cx="28" cy="28" r="26" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <text x="28" y="34" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="20" font-weight="500" fill="currentColor">3R</text>
+        </svg>
+        <span class="brand__name">
+          <span class="brand__name-main">3RBeauty</span>
+          <span class="brand__name-sub" data-i18n="brand.sub">Reduce · Release · Restore</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophy</a></li>
+          <li><a href="#system" data-i18n="nav.system">The 3R System</a></li>
+          <li><a href="#columns" data-i18n="nav.columns">Columns</a></li>
+          <li><a href="#journal" data-i18n="nav.journal">Journal</a></li>
+          <li><a href="#founders" data-i18n="nav.founders">Founders</a></li>
+          <li><a href="#membership" data-i18n="nav.membership">Membership</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="btn btn--ghost" id="openLogin" data-i18n="cta.signin">Sign in</button>
+        <button class="btn btn--primary" id="openRegister" data-i18n="cta.join">Join 3R</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__gradient"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__eyebrow">
+        <span class="hero__year">2026</span>
+        <span class="hero__line"></span>
+        <span data-i18n="hero.eyebrow">A new house of wellness beauty</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__title-line" data-i18n="hero.title1">Reduce</span>
+        <span class="hero__title-line hero__title-line--accent" data-i18n="hero.title2">Release</span>
+        <span class="hero__title-line" data-i18n="hero.title3">Restore</span>
+      </h1>
+
+      <p class="hero__sub" data-i18n="hero.sub">
+        An international body-recovery system built on three principles —
+        an anti-inflammatory life, the release of physical tension, and the restoration of energy rhythm.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#system" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Discover the 3R System</a>
+        <a href="#journal" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Read the Journal</a>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span data-i18n="hero.scroll">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Philosophy ============ -->
+  <section class="section section--cream" id="philosophy">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow" data-i18n="philosophy.eyebrow">Philosophy · 理念</span>
+        <h2 class="section__title" data-i18n="philosophy.title">
+          Beauty is the visible result of an inwardly restored body.
+        </h2>
+      </div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-grid__text">
+          <p data-i18n="philosophy.p1">
+            3RBeauty is not a cosmetics brand. It is a long-form experiment in human recovery —
+            documenting how the body changes when inflammation drops, tension is released, and energy returns.
+          </p>
+          <p data-i18n="philosophy.p2">
+            We believe true beauty is downstream of biology. So we study the foundations:
+            food, fascia, sleep, breath, and rhythm. Every product, ritual and piece of writing
+            we publish exists to serve those foundations.
+          </p>
+          <blockquote class="pull-quote">
+            <span data-i18n="philosophy.quote">"We are not selling beauty. We are documenting recovery — and beauty is the proof."</span>
+            <cite>— Richard Chen & Tina Liu</cite>
+          </blockquote>
+        </div>
+        <div class="philosophy-grid__visual">
+          <div class="visual-card">
+            <div class="visual-card__inner">
+              <span class="visual-card__num">01</span>
+              <h3 data-i18n="philosophy.v1t">Health</h3>
+              <p data-i18n="philosophy.v1d">Biology over cosmetics. Recovery over performance.</p>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="visual-card__inner">
+              <span class="visual-card__num">02</span>
+              <h3 data-i18n="philosophy.v2t">Beauty</h3>
+              <p data-i18n="philosophy.v2d">The visible result of an inwardly restored body.</p>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="visual-card__inner">
+              <span class="visual-card__num">03</span>
+              <h3 data-i18n="philosophy.v3t">Philosophy</h3>
+              <p data-i18n="philosophy.v3d">A discipline of rhythm, restraint and return.</p>
+            </div>
+          </div>
+          <div class="visual-card">
+            <div class="visual-card__inner">
+              <span class="visual-card__num">04</span>
+              <h3 data-i18n="philosophy.v4t">Brand</h3>
+              <p data-i18n="philosophy.v4d">A house built to outlast trends — for decades, not seasons.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ The 3R System ============ -->
+  <section class="section section--dark" id="system">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <span class="section__eyebrow" data-i18n="system.eyebrow">The 3R System · 身体恢复系统</span>
+        <h2 class="section__title" data-i18n="system.title">Three principles. One recovery.</h2>
+        <p class="section__lead" data-i18n="system.lead">
+          A framework that organizes nutrition, bodywork and sleep into one continuous practice of return.
+        </p>
+      </div>
+
+      <div class="system-grid">
+        <article class="r-card" data-r="1">
+          <header class="r-card__head">
+            <span class="r-card__code">R1</span>
+            <h3 class="r-card__title" data-i18n="system.r1t">Reduce Inflammation</h3>
+            <p class="r-card__zh" data-i18n="system.r1zh">降低炎症负担</p>
+          </header>
+          <p class="r-card__desc" data-i18n="system.r1d">
+            An anti-inflammatory life: food, micronutrients, gut health and metabolic rhythm.
+            We lower the body's background noise so signal can return.
+          </p>
+          <ul class="r-card__list">
+            <li data-i18n="system.r1l1">Anti-inflammatory nutrition</li>
+            <li data-i18n="system.r1l2">Gut & metabolic protocols</li>
+            <li data-i18n="system.r1l3">Targeted micronutrition</li>
+          </ul>
+        </article>
+
+        <article class="r-card r-card--accent" data-r="2">
+          <header class="r-card__head">
+            <span class="r-card__code">R2</span>
+            <h3 class="r-card__title" data-i18n="system.r2t">Release Tension</h3>
+            <p class="r-card__zh" data-i18n="system.r2zh">松解身体张力</p>
+          </header>
+          <p class="r-card__desc" data-i18n="system.r2d">
+            Fascia, breath, posture and movement — a daily release system to unlock
+            the structural and emotional tension the body silently carries.
+          </p>
+          <ul class="r-card__list">
+            <li data-i18n="system.r2l1">Fascia & soft-tissue release</li>
+            <li data-i18n="system.r2l2">Breath & nervous-system work</li>
+            <li data-i18n="system.r2l3">Posture & movement rituals</li>
+          </ul>
+        </article>
+
+        <article class="r-card" data-r="3">
+          <header class="r-card__head">
+            <span class="r-card__code">R3</span>
+            <h3 class="r-card__title" data-i18n="system.r3t">Restore Energy</h3>
+            <p class="r-card__zh" data-i18n="system.r3zh">恢复能量节律</p>
+          </header>
+          <p class="r-card__desc" data-i18n="system.r3d">
+            Sleep architecture, circadian alignment and recovery rhythm —
+            the deep work of putting energy back into the body so beauty can emerge.
+          </p>
+          <ul class="r-card__list">
+            <li data-i18n="system.r3l1">Sleep architecture</li>
+            <li data-i18n="system.r3l2">Circadian alignment</li>
+            <li data-i18n="system.r3l3">Recovery & rhythm tracking</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="system-ratio">
+        <h4 data-i18n="system.ratio.title">Our first 30-day content rhythm</h4>
+        <div class="ratio-bar">
+          <div class="ratio-bar__seg ratio-bar__seg--food" style="--w:40%">
+            <span class="ratio-bar__label">40% · <span data-i18n="system.ratio.food">Nutrition</span></span>
+          </div>
+          <div class="ratio-bar__seg ratio-bar__seg--release" style="--w:40%">
+            <span class="ratio-bar__label">40% · <span data-i18n="system.ratio.release">Release</span></span>
+          </div>
+          <div class="ratio-bar__seg ratio-bar__seg--sleep" style="--w:20%">
+            <span class="ratio-bar__label">20% · <span data-i18n="system.ratio.sleep">Sleep</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Columns ============ -->
+  <section class="section section--light" id="columns">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow" data-i18n="columns.eyebrow">Columns · 栏目</span>
+        <h2 class="section__title" data-i18n="columns.title">Three columns. One ongoing study.</h2>
+      </div>
+
+      <div class="columns-grid">
+        <a href="#" class="column-card column-card--01">
+          <div class="column-card__media">
+            <div class="column-card__art" data-art="reduce"></div>
+            <span class="column-card__tag" data-i18n="columns.tag1">Reduce · 抗炎</span>
+          </div>
+          <div class="column-card__body">
+            <h3 data-i18n="columns.t1">The Anti-Inflammatory Life</h3>
+            <p data-i18n="columns.d1">Food protocols, gut work, and the daily practices that quiet the body.</p>
+            <span class="column-card__cta" data-i18n="columns.read">Read the column →</span>
+          </div>
+        </a>
+
+        <a href="#" class="column-card column-card--02">
+          <div class="column-card__media">
+            <div class="column-card__art" data-art="release"></div>
+            <span class="column-card__tag" data-i18n="columns.tag2">Release · 松解</span>
+          </div>
+          <div class="column-card__body">
+            <h3 data-i18n="columns.t2">The Release System</h3>
+            <p data-i18n="columns.d2">Fascia, breath, posture — the architecture of physical and emotional release.</p>
+            <span class="column-card__cta" data-i18n="columns.read">Read the column →</span>
+          </div>
+        </a>
+
+        <a href="#" class="column-card column-card--03">
+          <div class="column-card__media">
+            <div class="column-card__art" data-art="restore"></div>
+            <span class="column-card__tag" data-i18n="columns.tag3">Restore · 恢复</span>
+          </div>
+          <div class="column-card__body">
+            <h3 data-i18n="columns.t3">The Energy Return</h3>
+            <p data-i18n="columns.d3">Sleep, circadian rhythm, and the slow craft of restoring your energy baseline.</p>
+            <span class="column-card__cta" data-i18n="columns.read">Read the column →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Journal / News ============ -->
+  <section class="section section--cream" id="journal">
+    <div class="container">
+      <div class="section__head section__head--row">
+        <div>
+          <span class="section__eyebrow" data-i18n="journal.eyebrow">Journal · 期刊</span>
+          <h2 class="section__title" data-i18n="journal.title">The recovery, in writing.</h2>
+        </div>
+        <a href="#" class="link-arrow" data-i18n="journal.all">View all entries →</a>
+      </div>
+
+      <div class="journal-grid">
+        <article class="journal-card journal-card--feature">
+          <div class="journal-card__media journal-card__media--feature">
+            <div class="journal-card__art" data-art="feature"></div>
+          </div>
+          <div class="journal-card__body">
+            <span class="journal-card__meta">
+              <span data-i18n="journal.cat1">Field Notes</span> · 2026.06.22
+            </span>
+            <h3 data-i18n="journal.f1t">Why we chose recovery over performance.</h3>
+            <p data-i18n="journal.f1d">
+              A founder's note on the decision to build 3RBeauty around recovery —
+              not optimization, not productivity, not biohacking. Recovery is the harder, longer, more honest path.
+            </p>
+            <span class="journal-card__author" data-i18n="journal.f1a">By Richard Chen</span>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-card__media">
+            <div class="journal-card__art" data-art="j1"></div>
+          </div>
+          <div class="journal-card__body">
+            <span class="journal-card__meta">
+              <span data-i18n="journal.cat2">Protocol</span> · 2026.06.20
+            </span>
+            <h3 data-i18n="journal.j2t">A 14-day anti-inflammatory reset.</h3>
+            <p data-i18n="journal.j2d">A complete protocol for the first two weeks of the 3R life.</p>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-card__media">
+            <div class="journal-card__art" data-art="j2"></div>
+          </div>
+          <div class="journal-card__body">
+            <span class="journal-card__meta">
+              <span data-i18n="journal.cat3">Release</span> · 2026.06.17
+            </span>
+            <h3 data-i18n="journal.j3t">Where the body hides its tension.</h3>
+            <p data-i18n="journal.j3d">A mapping of the seven regions where modern life accumulates strain.</p>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-card__media">
+            <div class="journal-card__art" data-art="j3"></div>
+          </div>
+          <div class="journal-card__body">
+            <span class="journal-card__meta">
+              <span data-i18n="journal.cat4">Sleep</span> · 2026.06.14
+            </span>
+            <h3 data-i18n="journal.j4t">Designing the sleep that designs you.</h3>
+            <p data-i18n="journal.j4d">How architecture, light and rhythm rebuild the night.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Founders ============ -->
+  <section class="section section--light" id="founders">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow" data-i18n="founders.eyebrow">Founders · 创始人</span>
+        <h2 class="section__title" data-i18n="founders.title">A house founded by two.</h2>
+      </div>
+
+      <div class="founders-grid">
+        <article class="founder">
+          <div class="founder__portrait">
+            <div class="founder__portrait-art" data-art="richard">
+              <span class="founder__initials">RC</span>
+            </div>
+          </div>
+          <div class="founder__body">
+            <h3 class="founder__name">陳宏强 · Richard Chen</h3>
+            <p class="founder__role" data-i18n="founders.r1role">Co-Founder · Health & Brand Architecture</p>
+            <p class="founder__bio" data-i18n="founders.r1bio">
+              Richard leads the philosophical and structural side of 3RBeauty —
+              the system, the brand, and the long-form documentation of recovery.
+            </p>
+          </div>
+        </article>
+
+        <article class="founder">
+          <div class="founder__portrait">
+            <div class="founder__portrait-art founder__portrait-art--accent" data-art="tina">
+              <span class="founder__initials">TL</span>
+            </div>
+          </div>
+          <div class="founder__body">
+            <h3 class="founder__name">刘婷 · Tina Liu</h3>
+            <p class="founder__role" data-i18n="founders.t1role">Co-Founder · Beauty & Practice</p>
+            <p class="founder__bio" data-i18n="founders.t1bio">
+              Tina leads the beauty and practice side of 3RBeauty — translating the system
+              into rituals, products and the lived experience of recovery.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Membership ============ -->
+  <section class="section section--dark" id="membership">
+    <div class="container">
+      <div class="membership">
+        <div class="membership__text">
+          <span class="section__eyebrow section__eyebrow--light" data-i18n="member.eyebrow">Membership · 会员</span>
+          <h2 class="section__title" data-i18n="member.title">Join the 3R house.</h2>
+          <p class="section__lead" data-i18n="member.lead">
+            A small, considered membership. Receive the journal, early access to protocols,
+            and the long arc of the recovery — in your inbox, in your language.
+          </p>
+          <ul class="membership__bullets">
+            <li data-i18n="member.b1">Bilingual journal · 中英双语期刊</li>
+            <li data-i18n="member.b2">Early access to 3R protocols</li>
+            <li data-i18n="member.b3">Founders' field notes</li>
+            <li data-i18n="member.b4">Invitations to private sessions</li>
+          </ul>
+        </div>
+        <div class="membership__cta">
+          <button class="btn btn--primary btn--lg btn--block" id="openRegister2" data-i18n="cta.join">Join 3R</button>
+          <button class="btn btn--ghost btn--lg btn--block btn--light" id="openLogin2" data-i18n="cta.signin">Sign in</button>
+          <p class="membership__hint" data-i18n="member.hint">Membership is free during 2026 — the founding year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer" id="newsroom">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="brand brand--footer">
+          <svg class="brand__mark" viewBox="0 0 56 56" aria-hidden="true">
+            <circle cx="28" cy="28" r="26" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <text x="28" y="34" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="20" font-weight="500" fill="currentColor">3R</text>
+          </svg>
+          <span class="brand__name">
+            <span class="brand__name-main">3RBeauty</span>
+            <span class="brand__name-sub" data-i18n="brand.sub">Reduce · Release · Restore</span>
+          </span>
+        </div>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          A house of health, beauty, philosophy & brand — founded in 2026 by Richard Chen & Tina Liu.
+        </p>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4 data-i18n="footer.c1t">The House</h4>
+          <ul>
+            <li><a href="#philosophy" data-i18n="footer.c1a">Philosophy</a></li>
+            <li><a href="#system" data-i18n="footer.c1b">The 3R System</a></li>
+            <li><a href="#founders" data-i18n="footer.c1c">Founders</a></li>
+            <li><a href="#" data-i18n="footer.c1d">Ethos</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.c2t">Columns</h4>
+          <ul>
+            <li><a href="#columns" data-i18n="footer.c2a">Reduce</a></li>
+            <li><a href="#columns" data-i18n="footer.c2b">Release</a></li>
+            <li><a href="#columns" data-i18n="footer.c2c">Restore</a></li>
+            <li><a href="#journal" data-i18n="footer.c2d">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.c3t">House</h4>
+          <ul>
+            <li><a href="#" data-i18n="footer.c3a">Careers</a></li>
+            <li><a href="#" data-i18n="footer.c3b">Press</a></li>
+            <li><a href="#" data-i18n="footer.c3c">Contact</a></li>
+            <li><a href="#" data-i18n="footer.c3d">Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.c4t">Legal</h4>
+          <ul>
+            <li><a href="#" data-i18n="footer.c4a">Privacy</a></li>
+            <li><a href="#" data-i18n="footer.c4b">Terms</a></li>
+            <li><a href="#" data-i18n="footer.c4c">Cookies</a></li>
+            <li><a href="#" data-i18n="footer.c4d">Trademarks</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 3RBeauty · 陳宏强 Richard Chen & 刘婷 Tina Liu.</span>
+        <span data-i18n="footer.rights">All rights reserved.</span>
+        <span class="footer__version" aria-label="Site version">v1.0.1</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Auth Modal ============ -->
+  <div class="modal" id="authModal" aria-hidden="true" role="dialog" aria-labelledby="authTitle">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <div class="modal__tabs">
+        <button class="modal__tab is-active" data-tab="login" data-i18n="auth.tab.login">Sign in</button>
+        <button class="modal__tab" data-tab="register" data-i18n="auth.tab.register">Join 3R</button>
+      </div>
+
+      <!-- Login form -->
+      <form class="auth-form is-active" id="loginForm" data-form="login" novalidate>
+        <h3 id="authTitle" class="auth-form__title" data-i18n="auth.login.title">Welcome back.</h3>
+        <p class="auth-form__sub" data-i18n="auth.login.sub">Continue your recovery.</p>
+
+        <label class="field">
+          <span class="field__label" data-i18n="auth.field.email">Email</span>
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label class="field">
+          <span class="field__label" data-i18n="auth.field.password">Password</span>
+          <input type="password" name="password" required minlength="6" autocomplete="current-password" />
+        </label>
+
+        <div class="auth-form__row">
+          <label class="checkbox">
+            <input type="checkbox" name="remember" />
+            <span data-i18n="auth.remember">Remember me</span>
+          </label>
+          <a href="#" class="auth-form__forgot" data-i18n="auth.forgot">Forgot password?</a>
+        </div>
+
+        <button class="btn btn--primary btn--block" type="submit" data-i18n="auth.login.submit">Sign in</button>
+        <p class="auth-form__msg" data-msg></p>
+      </form>
+
+      <!-- Register form -->
+      <form class="auth-form" id="registerForm" data-form="register" novalidate>
+        <h3 class="auth-form__title" data-i18n="auth.register.title">Join the house.</h3>
+        <p class="auth-form__sub" data-i18n="auth.register.sub">Create your 3R account — free during the founding year.</p>
+
+        <label class="field">
+          <span class="field__label" data-i18n="auth.field.name">Full name</span>
+          <input type="text" name="name" required autocomplete="name" />
+        </label>
+        <label class="field">
+          <span class="field__label" data-i18n="auth.field.email">Email</span>
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label class="field">
+          <span class="field__label" data-i18n="auth.field.password">Password</span>
+          <input type="password" name="password" required minlength="6" autocomplete="new-password" />
+        </label>
+
+        <label class="checkbox checkbox--terms">
+          <input type="checkbox" name="terms" required />
+          <span data-i18n="auth.terms">I agree to the Privacy & Terms of 3RBeauty.</span>
+        </label>
+
+        <button class="btn btn--primary btn--block" type="submit" data-i18n="auth.register.submit">Create account</button>
+        <p class="auth-form__msg" data-msg></p>
+      </form>
+
+      <!-- Account (logged-in view) -->
+      <div class="auth-form" data-form="account">
+        <h3 class="auth-form__title" data-i18n="auth.account.title">Your 3R account</h3>
+        <p class="auth-form__sub" id="accountEmail">—</p>
+        <div class="account-meta">
+          <div>
+            <span class="account-meta__label" data-i18n="auth.account.member">Member since</span>
+            <span class="account-meta__value" id="accountSince">—</span>
+          </div>
+          <div>
+            <span class="account-meta__label" data-i18n="auth.account.tier">Tier</span>
+            <span class="account-meta__value" data-i18n="auth.account.tierVal">Founding 2026</span>
+          </div>
+        </div>
+        <button class="btn btn--ghost btn--block" id="logoutBtn" data-i18n="auth.logout">Sign out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ Scripts ============ -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (in case tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log
+.env
+.env.local
+
+# Build outputs (reserved for future)
+dist/
+build/
+
+# Local backups / drafts (not for public repo)
+BK/
+backup/
+_drafts/
+*.bak

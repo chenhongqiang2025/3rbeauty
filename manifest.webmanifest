@@ -1,0 +1,27 @@
+{
+  "name": "3RBeauty",
+  "short_name": "3RBeauty",
+  "description": "A house of health, beauty, philosophy & brand — Reduce · Release · Restore.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F4EE",
+  "theme_color": "#0F4C3A",
+  "lang": "zh-CN",
+  "categories": ["lifestyle", "health", "wellness"],
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

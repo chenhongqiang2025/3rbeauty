@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F4C3A"/>
+      <stop offset="100%" stop-color="#0a3527"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.25" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#b9d6c8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#b9d6c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.85" cy="0.7" r="0.4">
+      <stop offset="0%" stop-color="#e8c9c9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e8c9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#orb1)"/>
+  <rect width="1200" height="630" fill="url(#orb2)"/>
+
+  <g transform="translate(80, 90)">
+    <circle cx="32" cy="32" r="30" fill="none" stroke="#C9A86A" stroke-width="1.4"/>
+    <text x="32" y="42" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="26" font-weight="500" fill="#F8F4EE">3R</text>
+  </g>
+
+  <text x="80" y="280" font-family="Cormorant Garamond, Georgia, serif" font-size="120" fill="#F8F4EE">Reduce</text>
+  <text x="80" y="400" font-family="Cormorant Garamond, Georgia, serif" font-size="120" font-style="italic" fill="#C9A86A">Release</text>
+  <text x="80" y="520" font-family="Cormorant Garamond, Georgia, serif" font-size="120" fill="#F8F4EE">Restore</text>
+
+  <text x="80" y="580" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#d9bf91">3RBEAUTY · A HOUSE OF HEALTH, BEAUTY, PHILOSOPHY &amp; BRAND</text>
+</svg>
