@@ -3,7 +3,7 @@
 > A house of health, beauty, philosophy & brand.
 > 健康 · 美 · 理念 · 品牌 — 一座国际级美学之家。
 
-**Reduce · Release · Restore** — an international body-recovery system by 陳宏强 Richard Chen & 刘婷 Tina Liu, founded in 2026.
+**Reduce · Release · Restore** — an international body-recovery system by Richard Chen & 刘婷 Tina Liu, founded in 2026.
 
 ---
 
@@ -156,6 +156,6 @@ git push                   # site auto-redeploys
 
 ## License
 
-© 2026 3RBeauty · 陳宏强 Richard Chen & 刘婷 Tina Liu. All rights reserved.
+© 2026 3RBeauty · Richard Chen & 刘婷 Tina Liu. All rights reserved.
 
 The brand, name, and content are proprietary. Source code in this repository may be referenced for personal study.
