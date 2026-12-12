@@ -264,7 +264,7 @@
       'journal.cat4': '睡眠',
       'journal.f1t': '为什么我们选择恢复，而不是表现。',
       'journal.f1d': '一封创始人的笔记 — 关于我们为什么把 3RBeauty 建立在「恢复」之上：不是优化，不是效率，不是 biohacking。恢复，是更难、更长、也更诚实的那条路。',
-      'journal.f1a': '撰文 · 陳宏强 Richard Chen',
+      'journal.f1a': '撰文 · Richard Chen',
       'journal.j2t': '14 天抗炎重置。',
       'journal.j2d': '3R 生活的前两周，一份完整的方案。',
       'journal.j3t': '身体把张力藏在哪里。',
@@ -288,7 +288,7 @@
       'member.b4': '私享活动邀请',
       'member.hint': '2026 创立年，会员免费。',
 
-      'footer.tagline': '健康 · 美 · 理念 · 品牌 — 由陳宏强 Richard Chen 与刘婷 Tina Liu 于 2026 年共同创立。',
+      'footer.tagline': '健康 · 美 · 理念 · 品牌 — 由Richard Chen 与刘婷 Tina Liu 于 2026 年共同创立。',
       'footer.c1t': '本馆',
       'footer.c1a': '理念',
       'footer.c1b': '3R 体系',
